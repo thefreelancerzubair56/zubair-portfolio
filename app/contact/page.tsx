@@ -3,9 +3,9 @@ import Reveal from "../Components/Reveal";
 import ContactForm from "../Components/Contactform";
 
 const info = [
-  { icon: Mail, label: "Email", value: "thefreelancerzubair56@gmail.com" },
-  { icon: Phone, label: "Phone", value: "+1 (415) 555-0182" },
-  { icon: MapPin, label: "Location", value: "California, USA" },
+  { icon: Mail, label: "Email", value: "devzubair56@gmail.com" },
+  { icon: Phone, label: "Phone", value: "+92 325 4855257" },
+  { icon: MapPin, label: "Location", value: "Lahore, Pakistan" },
 ];
 
 export default function ContactPage() {

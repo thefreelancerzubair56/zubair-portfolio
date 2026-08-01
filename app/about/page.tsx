@@ -9,10 +9,23 @@ const skills = [
   { name: "React Native", level: 75 },
 ];
 
+
 const timeline = [
-  { year: "2024 — Now", title: "Senior Full-Stack Developer, Freelance", desc: "Building web & mobile products for clients across fintech and health-tech." },
-  { year: "2021 — 2024", title: "Front-End Engineer, Northline", desc: "Led the redesign of a data dashboard used by 40,000+ daily users." },
-  { year: "2019 — 2021", title: "Junior Developer, Finomo", desc: "Shipped first production React app; learned the back-end half of the stack." },
+  {
+    year: "2025 — Now",
+    title: "Full-Stack Web Developer, Freelance",
+    desc: "Building modern, scalable web applications with React, Next.js, Node.js, and databases for clients and businesses."
+  },
+  {
+    year: "2024 — 2025",
+    title: "Full-Stack Developer",
+    desc: "Developed responsive front-end interfaces, REST APIs, dashboards, and database-driven web applications from end to end."
+  },
+  {
+    year: "2023 — 2024",
+    title: "Junior Web Developer",
+    desc: "Built and maintained web applications while gaining hands-on experience with React, JavaScript, Node.js, APIs, and SQL databases."
+  },
 ];
 
 export default function AboutPage() {
@@ -27,16 +40,12 @@ export default function AboutPage() {
             I build things for the web —{" "}
             <span className="text-accent">start to finish.</span>
           </h1>
-          <p className="text-muted mt-6 leading-relaxed">
-            I&apos;m Lara, a full-stack web &amp; mobile developer based in
-            California, USA. Over the last several years I&apos;ve worked
-            across the whole product lifecycle: research, UX, front-end,
-            back-end, and the unglamorous parts like deployment and
-            monitoring. I care most about interfaces that feel considered —
-            fast, legible, and a little bit alive.
+          <p className="text-muted text-sm mt-6 leading-relaxed">
+           I'm Zubair, a full-stack web developer based in Lahore, Pakistan. I work across the full web development lifecycle — from building clean, responsive interfaces to developing robust back-end systems, APIs, databases, and handling deployment. I care about creating web experiences that feel polished, fast, intuitive, and reliable, with attention to both the user experience and the technical details behind it.
+
           </p>
           <div className="grid grid-cols-3 gap-6 mt-10">
-            {[["4+", "Years"], ["60+", "Projects"], ["30+", "Clients"]].map(([n, l]) => (
+            {[["2+", "Years"], ["60+", "Projects"], ["30+", "Clients"]].map(([n, l]) => (
               <div key={l}>
                 <p className="font-display text-3xl text-ink">{n}</p>
                 <p className="text-muted text-sm">{l}</p>
@@ -48,7 +57,7 @@ export default function AboutPage() {
         <Reveal delay={0.15}>
           <div className="relative aspect-[4/5] rounded-3xl overflow-hidden border border-line">
             <Image
-              src="https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=1000&auto=format&fit=crop"
+              src="/Gemini_Generated_Image_xsi0tmxsi0tmxsi0.png"
               alt="Lara at her desk"
               fill
               className="object-cover"

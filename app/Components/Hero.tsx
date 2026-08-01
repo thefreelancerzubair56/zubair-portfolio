@@ -87,7 +87,7 @@ export default function Hero() {
 
           <div className="flex gap-8 mt-14 text-sm">
             {[
-              ["4+", "Years Experience"],
+              ["2+", "Years Experience"],
               ["60+", "Projects Done"],
               ["30+", "Happy Clients"],
             ].map(([n, l]) => (
@@ -114,7 +114,7 @@ export default function Hero() {
         >
           <div className="relative aspect-[4/5] rounded-3xl overflow-hidden border border-line bg-panel shadow-[0_0_80px_rgba(57,255,138,0.08)]">
             <Image
-              src="https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=1000&auto=format&fit=crop"
+              src="/Gemini_Generated_Image_jwk3l7jwk3l7jwk3 (1).png"
               alt="Lara, web programmer, working on a laptop"
               fill
               priority

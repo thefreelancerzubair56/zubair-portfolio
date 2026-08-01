@@ -37,23 +37,37 @@ export default function Footer() {
             ))}
           </ul>
 
-          <div className="flex gap-4">
-            {[FaGithub, FaInstagram, FaTwitter, FaFacebook].map((Icon, i) => (
-              <a
-                key={i}
-                href="#"
-                className="w-9 h-9 rounded-full border border-line flex items-center justify-center hover:border-accent hover:text-accent transition-colors"
-                aria-label="Social link"
-              >
-                <Icon size={16} />
-              </a>
-            ))}
-          </div>
+         <div className="flex gap-4">
+  <a
+    href="https://www.instagram.com/zubairjutt._11?igsh=MTU1MGthY3hraXVwZA=="
+    target="_blank"
+    rel="noopener noreferrer"
+    className="w-9 h-9 rounded-full border border-line flex items-center justify-center hover:border-accent hover:text-accent transition-colors"
+    aria-label="Instagram"
+  >
+    <FaInstagram size={16} />
+  </a>
+
+  <a
+    href="#"
+    className="w-9 h-9 rounded-full border border-line flex items-center justify-center hover:border-accent hover:text-accent transition-colors"
+    aria-label="GitHub"
+  >
+    <FaGithub size={16} />
+  </a>
+
+  <a
+    href="#"
+    className="w-9 h-9 rounded-full border border-line flex items-center justify-center hover:border-accent hover:text-accent transition-colors"
+    aria-label="Facebook"
+  >
+    <FaFacebook size={16} />
+  </a>
+</div>
         </div>
 
         <p className="text-center text-xs text-muted mt-10">
-          © {new Date().getFullYear()} Lara. All rights reserved. Built with
-          Next.js.
+          © {new Date().getFullYear()} zubair. All rights reserved.
         </p>
       </div>
     </footer>
