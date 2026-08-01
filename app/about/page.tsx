@@ -56,7 +56,7 @@ export default function AboutPage() {
         <Reveal delay={0.15}>
           <div className="relative aspect-[4/5] rounded-3xl overflow-hidden border border-line">
             <Image
-              src="/Gemini_Generated_Image_xsi0tmxsi0tmxsi0.png"
+              src="/ChatGPT Image Aug 1, 2026, 05_57_52 PM.png"
               alt="Lara at her desk"
               fill
               className="object-cover"
