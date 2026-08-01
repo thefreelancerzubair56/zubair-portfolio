@@ -6,7 +6,6 @@ const skills = [
   { name: "Node.js / Express", level: 90 },
   { name: "TypeScript", level: 88 },
   { name: "UI / UX Design", level: 80 },
-  { name: "React Native", level: 75 },
 ];
 
 
