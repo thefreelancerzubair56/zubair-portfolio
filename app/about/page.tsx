@@ -1,6 +1,15 @@
 import Image from "next/image";
 import Reveal from "../Components/Reveal";
 
+export const metadata = {
+  title: "About",
+  description:
+    "Learn more about Zubair, a full-stack web developer specializing in modern web apps, backend systems, CRM tools, and business-focused digital products.",
+  alternates: {
+    canonical: "/about",
+  },
+};
+
 const skills = [
   { name: "React / Next.js", level: 95 },
   { name: "Node.js / Express", level: 90 },
@@ -54,7 +63,7 @@ export default function AboutPage() {
         </Reveal>
 
         <Reveal delay={0.15}>
-          <div className="relative aspect-[4/5] rounded-3xl overflow-hidden border border-line">
+          <div className="relative aspect-4/5 rounded-3xl overflow-hidden border border-line">
             <Image
               src="/ChatGPT Image Aug 1, 2026, 05_57_52 PM.png"
               alt="Lara at her desk"

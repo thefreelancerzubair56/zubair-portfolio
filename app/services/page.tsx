@@ -3,6 +3,15 @@ import { ArrowRight, Code2, Layers, Smartphone, Server } from "lucide-react";
 import Reveal from "../Components/Reveal";
 import { services } from "../Data/Data";
 
+export const metadata = {
+  title: "Services",
+  description:
+    "Web development services including full-stack websites, custom CRM systems, dashboards, API integrations, and AI chatbot solutions for growing businesses.",
+  alternates: {
+    canonical: "/services",
+  },
+};
+
 const icons = [Code2, Server, Layers, Smartphone];
 
 const process = [

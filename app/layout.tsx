@@ -18,9 +18,57 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Zubair — Web Programmer & Full-Stack Developer",
+  metadataBase: new URL("https://zubair-portfolio.vercel.app"),
+  title: {
+    default: "Zubair | Full-Stack Web Developer in Lahore, Pakistan",
+    template: "%s | Zubair",
+  },
   description:
-    "Portfolio of Zubair, a full-stack developer based in lahore,Pakistan.",
+    "Zubair is a full-stack web developer in Lahore, Pakistan, building modern websites, CRMs, dashboards, and AI chatbot solutions for businesses and startups.",
+  applicationName: "Zubair Portfolio",
+  authors: [{ name: "Zubair" }],
+  creator: "Zubair",
+  publisher: "Zubair",
+  keywords: [
+    "Zubair",
+    "full-stack developer Lahore",
+    "web developer Pakistan",
+    "Next.js developer",
+    "React developer",
+    "Node.js developer",
+    "CRM developer",
+    "chatbot developer",
+    "portfolio website",
+    "website development Pakistan",
+    "custom website developer",
+  ],
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+    },
+  },
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    title: "Zubair | Full-Stack Web Developer in Lahore, Pakistan",
+    description:
+      "Full-stack web developer creating scalable websites, dashboards, CRMs, and chatbot systems for businesses and startups.",
+    url: "https://zubair-portfolio.vercel.app",
+    siteName: "Zubair Portfolio",
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Zubair | Full-Stack Web Developer",
+    description:
+      "Modern business websites, CRMs, and AI chatbot solutions built by a full-stack developer in Lahore, Pakistan.",
+    creator: "@zubairdev",
+  },
 };
 
 export default function RootLayout({

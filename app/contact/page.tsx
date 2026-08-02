@@ -2,6 +2,15 @@ import { Mail, MapPin, Phone } from "lucide-react";
 import Reveal from "../Components/Reveal";
 import ContactForm from "../Components/Contactform";
 
+export const metadata = {
+  title: "Contact",
+  description:
+    "Contact Zubair for custom website development, CRM development, AI chatbot integration, and full-stack product work.",
+  alternates: {
+    canonical: "/contact",
+  },
+};
+
 const info = [
   { icon: Mail, label: "Email", value: "devzubair56@gmail.com" },
   { icon: Phone, label: "Phone", value: "+92 325 4855257" },
