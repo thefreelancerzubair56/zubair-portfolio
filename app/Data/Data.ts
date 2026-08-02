@@ -158,15 +158,51 @@ export const projects = [
 export const services = [
   {
     title: "Front-End Development",
-    desc: "Pixel-accurate, responsive interfaces built with React and Next.js, animated with intent rather than decoration.",
+    desc: "Pixel-perfect, responsive interfaces built with React.js and Next.js, with clean UI, smooth interactions, and performance-focused development.",
   },
   {
     title: "Back-End Development",
-    desc: "APIs and services in Node.js with clean data models, auth, and background jobs that scale past the demo.",
+    desc: "Reliable Node.js and Express.js backends with REST APIs, authentication, business logic, database integration, and scalable server-side architecture.",
   },
   {
-    title: "Full-Stack Web Apps",
-    desc: "End-to-end products — from schema to shipped UI — for startups that need one person who can own the whole stack.",
+    title: "Full-Stack Web Development",
+    desc: "Complete web applications built from frontend to backend, database, APIs, authentication, and deployment with a focus on real-world performance.",
+  },
+  {
+    title: "CRM & ERP Development",
+    desc: "Custom CRM and ERP systems for managing leads, customers, bookings, projects, teams, workflows, reports, and day-to-day business operations.",
+  },
+  {
+    title: "AI Chatbots & Automation",
+    desc: "AI-powered chatbots and business automation solutions that handle customer support, lead qualification, appointment booking, and repetitive workflows.",
+  },
+  {
+    title: "API Development & Integration",
+    desc: "Secure REST API development and third-party integrations connecting websites and applications with payments, maps, calendars, messaging, AI services, and external platforms.",
+  },
+  {
+    title: "Database Development",
+    desc: "Well-structured database solutions using MySQL and PostgreSQL with efficient schemas, relationships, queries, and data management for production applications.",
+  },
+  {
+    title: "E-commerce Development",
+    desc: "Modern e-commerce websites with product catalogs, shopping flows, customer accounts, backend management, APIs, and responsive experiences built for online businesses.",
+  },
+  {
+    title: "Business & Portfolio Websites",
+    desc: "Professional business, company, portfolio, and service websites designed to build credibility, showcase work, and create a strong online presence.",
+  },
+  {
+    title: "UI/UX Implementation",
+    desc: "Clean and user-friendly interfaces translated from ideas, designs, or requirements into responsive and production-ready web experiences.",
+  },
+  {
+    title: "Web Performance & Optimization",
+    desc: "Performance improvements focused on faster loading, optimized API requests, efficient state management, responsive layouts, and better overall user experience.",
+  },
+  {
+    title: "Deployment & Hosting",
+    desc: "Production deployment and hosting setup for web applications, including VPS, cPanel, domains, environment variables, databases, and server configuration.",
   },
 ];
 
