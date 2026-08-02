@@ -5,43 +5,154 @@ export const nav = [
   { label: "Services", href: "/services" },
 ];
 
+export const projectCategories = [
+  "All",
+  "Websites",
+  "CRMs",
+  "Chatbots",
+] as const;
+
+export type ProjectCategory = (typeof projectCategories)[number];
+
 export const projects = [
   {
-    slug: "node-inventory-api",
-    tag: "Web Application",
-    title: "Node JS Project",
-    desc: "A real-time inventory and order API built on Node.js and Express, handling authentication, websockets, and a queue-based checkout flow.",
-    image:
-      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200&auto=format&fit=crop",
-    stack: ["Node.js", "Express", "MongoDB", "Socket.io"],
+    slug: "trendy-rental-website",
+    category: "Websites",
+    tag: "Rental Platform",
+    title: "Trendy Rental – Stylish Home Rental Web App",
+    desc: "A modern rental platform connecting property owners and tenants with a fast, secure, and user-friendly experience for browsing, booking, and managing property listings.",
+    image: "/WhatsApp Image 2026-08-02 at 4.27.45 PM.jpeg",
+    gallery: [
+      "/WhatsApp Image 2026-08-02 at 4.27.45 PM.jpeg",
+      "/WhatsApp Image 2026-08-02 at 4.27.45 PM (1).jpeg",
+      "/WhatsApp Image 2026-08-02 at 4.27.45 PM (2).jpeg",
+      "/WhatsApp Image 2026-08-02 at 4.27.45 PM (3).jpeg",
+    ],
+    stack: ["React.js", "Tailwind CSS", "Node.js"],
   },
   {
-    slug: "admin-dashboard",
-    tag: "Web Application",
-    title: "Admin Dashboard",
-    desc: "A data-dense analytics dashboard with live charts, role-based access, and a dark-mode-first component system.",
-    image:
-      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200&auto=format&fit=crop",
-    stack: ["React", "Recharts", "Tailwind", "PostgreSQL"],
+    slug: "servixa-technology-portfolio",
+    category: "Websites",
+    tag: "Portfolio Website",
+    title: "Servixa Technology – IT Company Website",
+    desc: "A modern and responsive portfolio website for Servixa Technology, designed to showcase its software solutions, technical expertise, and professional digital presence.",
+    image: "/WhatsApp Image 2026-08-02 at 4.38.28 PM.jpeg",
+    gallery: [
+      "/WhatsApp Image 2026-08-02 at 4.38.28 PM.jpeg",
+      "/WhatsApp Image 2026-08-02 at 4.38.28 PM (1).jpeg",
+      "/WhatsApp Image 2026-08-02 at 4.38.28 PM (2).jpeg",
+      "/WhatsApp Image 2026-08-02 at 4.38.28 PM (4).jpeg",
+      "/WhatsApp Image 2026-08-02 at 4.38.28 PM (3).jpeg",
+    ],
+    stack: ["Next.js", "Tailwind CSS", "Node.js"],
   },
   {
-    slug: "react-forecast-app",
-    tag: "Web Application",
-    title: "React JS Application",
-    desc: "A predictive analytics front-end for a fintech client, visualizing trend forecasts with smooth chart transitions.",
-    image:
-      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200&auto=format&fit=crop",
-    stack: ["React", "Framer Motion", "D3.js"],
+    slug: "growthfuel-ecommerce-website",
+    category: "Websites",
+    tag: "E-commerce Website",
+    title: "Basra fabrics – Modern E-commerce Website",
+    desc: "A modern and responsive e-commerce website built to provide a smooth shopping experience with product browsing, intuitive navigation, and a fast, user-friendly interface.",
+    image: "/WhatsApp Image 2026-08-02 at 4.48.07 PM.jpeg",
+    gallery: [
+      "/WhatsApp Image 2026-08-02 at 4.48.07 PM.jpeg",
+      "/WhatsApp Image 2026-08-02 at 4.48.07 PM (1).jpeg",
+      "/WhatsApp Image 2026-08-02 at 4.48.07 PM (2).jpeg",
+      "/WhatsApp Image 2026-08-02 at 4.48.07 PM (3).jpeg",
+      "/WhatsApp Image 2026-08-02 at 4.48.07 PM (4).jpeg",
+      "/WhatsApp Image 2026-08-02 at 4.48.07 PM (5).jpeg",
+      "/WhatsApp Image 2026-08-02 at 4.48.07 PM (6).jpeg",
+    ],
+    stack: ["React.js", "Node.js", "Tailwind CSS"],
   },
   {
-    slug: "mobile-fitness-app",
-    tag: "Mobile Application",
-    title: "Fit Track Mobile",
-    desc: "Cross-platform fitness tracker with offline-first sync and animated progress rings.",
-    image:
-      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200&auto=format&fit=crop",
-    stack: ["React Native", "Expo", "Firebase"],
+    slug: "childcare-crm",
+    category: "CRMs",
+    tag: "Childcare CRM",
+    title: "Childcare CRM – Lead & Booking Management System",
+    desc: "A complete childcare CRM designed to help childcare centers manage leads, families, bookings, and follow-ups from one centralized dashboard. The system provides clear operational insights and makes it easier to track inquiries, convert leads into families, and manage upcoming bookings.",
+    image: "/WhatsApp Image 2026-08-02 at 5.09.24 PM.jpeg",
+    gallery: [
+      "/WhatsApp Image 2026-08-02 at 5.09.24 PM.jpeg",
+      "/WhatsApp Image 2026-08-02 at 5.08.54 PM.jpeg",
+      "/WhatsApp Image 2026-08-02 at 5.08.54 PM (1).jpeg",
+      "/WhatsApp Image 2026-08-02 at 5.08.54 PM (2).jpeg",
+      "/WhatsApp Image 2026-08-02 at 5.08.54 PM (4).jpeg",
+      "/WhatsApp Image 2026-08-02 at 5.08.54 PM (5).jpeg",
+      "/WhatsApp Image 2026-08-02 at 5.08.54 PM (6).jpeg",
+      "/WhatsApp Image 2026-08-02 at 5.08.54 PM (7).jpeg",
+    ],
+    stack: ["Next.js", "Node.js", "MySQL"],
   },
+  // {
+  //   slug: "leadpilot-crm",
+  //   category: "CRMs",
+  //   tag: "Sales CRM",
+  //   title: "LeadPilot CRM",
+  //   desc: "A sales automation platform for lead capture, tracking, activities, and reporting with a sales pipeline view built for everyday team usage.",
+  //   image:
+  //     "https://images.unsplash.com/photo-1551434678-e076c223a692?q=80&w=1200&auto=format&fit=crop",
+  //   stack: ["Next.js", "Prisma", "Tailwind"],
+  // },
+  // {
+  //   slug: "supportflow-desk",
+  //   category: "CRMs",
+  //   tag: "Support CRM",
+  //   title: "SupportFlow Desk",
+  //   desc: "A service management system for customer support teams, combining ticket flow, knowledge base access, and team productivity metrics.",
+  //   image:
+  //     "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop",
+  //   stack: ["React", "Express", "MongoDB"],
+  // },
+  // {
+  //   slug: "atlas-workflow-crm",
+  //   category: "CRMs",
+  //   tag: "Operations CRM",
+  //   title: "Atlas Workflow CRM",
+  //   desc: "A workflow-based CRM with custom modules, milestone tracking, and role-based visibility for teams managing multiple client accounts.",
+  //   image:
+  //     "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1200&auto=format&fit=crop",
+  //   stack: ["Next.js", "Supabase", "Auth"],
+  // },
+  // {
+  //   slug: "quickreply-ai-bot",
+  //   category: "Chatbots",
+  //   tag: "Customer Bot",
+  //   title: "QuickReply AI Bot",
+  //   desc: "A conversational bot for automated FAQs, appointment booking, and lead capture with a clean support flow across websites and WhatsApp.",
+  //   image:
+  //     "https://images.unsplash.com/photo-1531482615713-2afd69097998?q=80&w=1200&auto=format&fit=crop",
+  //   stack: ["Node.js", "OpenAI", "Webhook"],
+  // },
+ {
+  slug: "carebot-assistant",
+  category: "Chatbots",
+  tag: "Healthcare AI Chatbot",
+  title: "CareBot – Healthcare Support Assistant",
+  desc: "An AI-powered healthcare support chatbot designed to help patients get quick answers, understand available services, book appointments, and connect with staff when human assistance is needed.",
+  image:
+    "https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=1200&auto=format&fit=crop",
+  stack: ["Next.js", "Node.js", "OpenAI API"],
+},
+  // {
+  //   slug: "salesiq-concierge",
+  //   category: "Chatbots",
+  //   tag: "Sales Chatbot",
+  //   title: "SalesIQ Concierge",
+  //   desc: "A sales-focused bot that qualifies users, provides product recommendations, and engages prospects before they leave a landing page.",
+  //   image:
+  //     "https://images.unsplash.com/photo-1556157382-97eda2d62296?q=80&w=1200&auto=format&fit=crop",
+  //   stack: ["React", "Chatbot API", "Analytics"],
+  // },
+  // {
+  //   slug: "bookease-assistant",
+  //   category: "Chatbots",
+  //   tag: "Booking Bot",
+  //   title: "BookEase Assistant",
+  //   desc: "An appointment booking bot for local businesses, designed around calendar integration, reminders, and quick customer-friendly interactions.",
+  //   image:
+  //     "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1200&auto=format&fit=crop",
+  //   stack: ["Next.js", "Calendar API", "Automation"],
+  // },
 ];
 
 export const services = [
@@ -57,9 +168,7 @@ export const services = [
     title: "Full-Stack Web Apps",
     desc: "End-to-end products — from schema to shipped UI — for startups that need one person who can own the whole stack.",
   },
- 
 ];
-
 
 export const testimonials = [
   {
